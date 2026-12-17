@@ -1,0 +1,16 @@
+{
+  "private": true,
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "esbuild": "0.28.2",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "playwright": "1.66.0",
+    "pngjs": "7.0.0",
+    "recast-navigation": "0.44.0",
+    "three": "0.187.0",
+    "three-mesh-bvh": "0.10.1"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
